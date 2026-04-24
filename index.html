@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimuladorPedidos</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!--Container principal de páginas-->
+  <div class="container">
+    <!--Título principal-->
+    <h1> Simulador de pedido do TDS26</h1> 
+    <!--Subtitulo-->
+    <p class="subtitulo">
+        Bem-vindo a lacheria do TDS!
+        Aqui você come mais e paga menos
+    </p>
+    <!--Área que contém todos os produtos-->
+  <div class="cards">
+    <!--Card = um produto-->
+    <!--Usamos label para que clicar no card marques checkbox-->
+    <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="hamburguer">
+
+        <!--Imagem do produto-->
+        <img src="assets/download (1).png" alt="hamburguer">
+    <!--Nome do produto-->
+    <h2> hambúrguer</h2>
+            <!--Descrição-->
+                <p> Pão, carne, queijo, tomate, alface, queijo carne 2</p>
+<!--Preço-->
+            <span> R$25,00</span>
+</label>
+
+<!--Batata-->
+ <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="batata">
+
+        <!--Imagem do produto-->
+        <img src="assets/batata1.png" alt="batata">
+<!--Nome do produto-->
+<h2> batata(P)</h2>
+<!--Descrição-->
+<p> Tão somente batata colhida no campos </p>
+<!--Preço-->
+<span> R$10,00</span>
+</label>
+
+<!--Nuggets-->
+ <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="nuggets">
+
+        <!--Imagem do produto-->
+        <img src="assets/nuggets1.png" alt="nuggets">
+<!--Nome do produto-->
+<h2> nuggets</h2>
+<!--Descrição-->
+<p> O melhor nuggets semiindrudrializado está aqui</p>
+<!--Preço-->
+<span> R$15,00</span>
+</label>
+
+<!--Coquinha-->
+ <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="coca-cola">
+
+        <!--Imagem do produto-->
+        <img src="assets/coca1.png" alt="coca-cola">
+<!--Nome do produto-->
+<h2> coca-cola</h2>
+<p>lata 350ml</p>
+<!--Descrição-->
+<p> Água gaseificada, açúcar, cafeína, extrato de noz de cola, corante caramelo IV (INS 150d) e acidulante ácido fosfórico</p>
+<!--Preço-->
+<span> R$15,00</span>
+</label>
+
+<!--Sorvete-->
+ <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="sorvete">
+
+        <!--Imagem do produto-->
+        <img src="assets/sorvete1.png" alt="sorvete">
+<!--Nome do produto-->
+<h2>sorvete</h2>
+<!--Descrição-->
+<p> É uma sobremesa gelada, cremosa e doce, produzida á base de laticínios leite, açucar e saborizantes</p>
+<!--Preço-->
+<span> R$20,00</span>
+</label>
+
+<!--Pizza-->
+ <label class="card">
+        <!--Checkbox que identifca se o item está selecionado-->
+        <input type="checkbox" id="pizza">
+
+        <!--Imagem do produto-->
+        <img src="assets/pizza1.png" alt="pizza">
+<!--Nome do produto-->
+<h2>pizza</h2>
+<!--Descrição-->
+<p> Massa de pão (farinha, água, fermento, sal), variando entre fina e crocante</p>
+<!--Preço-->
+<span> R$50,00</span>
+</label>
+
+
+        </div>
+        <!--Botão que chama a função calcular() para somar o pedido-->
+        <button onclick="calcular()">calcular Pedido</button>
+        <!--Área de resultado do pedido-->
+        <div id="resultado" class="resultado"></div>
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
